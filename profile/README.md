@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Crow: verifiable settlement for AI commerce. Crows perched on power lines, one in flight." width="100%">
+  <img src="banner.png" alt="Crow: verifiable settlement for AI commerce. Four crows on a power line, one taking off." width="100%">
 </p>
 
 <p align="center">
