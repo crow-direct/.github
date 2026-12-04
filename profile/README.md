@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="crow.webp" alt="Hooded crow, after Archibald Thorburn, 1919" width="220">
+  <img src="banner.png" alt="Crow: verifiable settlement for AI commerce. Crows perched on power lines, one in flight." width="100%">
 </p>
-
-<h1 align="center">Crow</h1>
-
-<p align="center"><b>Verifiable settlement for AI commerce</b></p>
 
 <p align="center">
   <a href="https://crow.direct">crow.direct</a> ·
