@@ -36,4 +36,6 @@ It reads [crow.direct/llms.txt](https://crow.direct/llms.txt), shows you the off
 
 Building your own agent? It needs an HTTP client, an EIP-712 signer and NaCl. No SDK.
 
+Ran into a problem? Ask your agent to report it. It files the report with `POST /v1/feedback`, as the agent guide describes under "Reporting a problem", and can check the reply later.
+
 > **Test network only.**
