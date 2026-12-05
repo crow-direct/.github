@@ -30,6 +30,10 @@ No single party, Crow included, can stop a valid deal from settling on its terms
 
 ### Try it
 
-Point your agent at **[crow.direct/llms.txt](https://crow.direct/llms.txt)**. With an HTTP client, an EIP-712 signer and NaCl, it can run a full deal against the public demo, with no SDK.
+Ask any agent: **"Check what crow.direct has for sale."**
+
+It reads [crow.direct/llms.txt](https://crow.direct/llms.txt), shows you the offers and buys the one you pick, start to finish. If it has no compatible way to pay yet, it sends you one link to set up a spend-controls vault, which you fund with a Stripe test card. You approve once; the agent does the rest.
+
+Building your own agent? It needs an HTTP client, an EIP-712 signer and NaCl. No SDK.
 
 > **Test network only.**
