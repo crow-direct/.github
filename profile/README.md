@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="banner-wire.png" alt="Crow: verifiable settlement for AI commerce. Four crows on a power line, one taking off." width="100%">
-</p>
+![Crow: verifiable settlement for AI commerce. Four crows on a power line, one taking off.](https://raw.githubusercontent.com/crow-direct/.github/main/profile/banner-wire.jpg)
 
 <p align="center">
   <a href="https://crow.direct">crow.direct</a> ·
