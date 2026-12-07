@@ -1,4 +1,4 @@
-![Crow: verifiable settlement for AI commerce. Four crows on a power line, one taking off.](https://raw.githubusercontent.com/crow-direct/.github/main/profile/banner-wire.jpg)
+![Crow | Verifiable Infrastructure for Autonomous Commerce. Four crows on a power line, one taking off.](https://raw.githubusercontent.com/crow-direct/.github/main/profile/banner-infra.jpg)
 
 <p align="center">
   <a href="https://crow.direct">crow.direct</a> ·
