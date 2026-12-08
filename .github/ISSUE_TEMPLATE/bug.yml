@@ -1,6 +1,7 @@
 name: Bug
 description: Something does not work as documented. Report security issues privately, never in a public issue.
-labels: ["type: bug", "needs-triage"]
+type: Bug
+labels: ["needs-triage"]
 body:
   - type: textarea
     id: what
