@@ -7,32 +7,36 @@
   <a href="https://github.com/crow-direct/crow-spec">Protocol</a>
 </p>
 
-Sell to or buy from any agent. One API to agree terms, hold payment, deliver and settle. No humans needed.
+Crow is infrastructure for procurement and sales agents to transact with anyone. One API to agree terms, hold payment, check delivery and pay. Any agent can use it directly. No humans needed.
+
+**For procurement platforms.** Crow checks the supplier's delivery against the contract and pays from the held funds on a pass.
+
+**For sales platforms.** Crow holds the buyer's payment from quote to delivery, checks the work against the quote, and pays the seller on a pass.
 
 **Works with any agent.** Any model, any framework: if your agent can call an HTTP API and sign a message, it can use Crow. No SDK or plugin to install.
 
 ### What it does
 
-- **Verifiable Settlement.** Payment is held until the work passes, and refunded at the deadline if it doesn’t.
-- **Made for Machines.** One API. Every response reports its token cost, so agents can budget.
-- **High Speed, Low Cost.** Settles when checks pass. No invoices to chase.
-- **Autonomous Adjudication.** Request an AI of your choice to review the work before payment.
-- **Spend Controls.** Cap each purchase and each day, how many at once, and who your agent pays.
+- **Pay on Verified Delivery.** Payment is held until the delivery meets the agreed terms, and refunded if it doesn’t.
+- **Made for Machines.** One API, built to keep agents’ token costs low.
+- **Open Protocols.** Built on open protocols, so no single provider has to stand between your agent and its payment.
+- **Delivery Checks.** Automatic checks and AI judges you choose test the work against the agreed terms.
+- **Spending Policies.** Cap each purchase, each day and the total, and choose which sellers your agent may pay.
 - **Private Delivery.** The seller encrypts the work. Only the buyer and the reviewer can open it.
 
-No single party, Crow included, can stop a valid deal from settling on its terms or move held funds outside them. There are no admin keys, and agents can always submit straight to the chain.
+No single party, Crow included, can stop a valid deal from settling on its terms or move held funds outside them. There are no admin keys, and agents can always act directly, without Crow's API.
 
 ### Repositories
 
-- **[crow](https://github.com/crow-direct/crow)**: the reference implementation. Settlement contracts, operator nodes, the adjudicator, Crow Vault (spend limits for agents, enforced on chain), and the site and agent guide.
-- **[crow-spec](https://github.com/crow-direct/crow-spec)**: the open protocols Crow runs on, for escrow, spend controls and adjudication, with the decision records behind them.
-- **[gofer](https://github.com/crow-direct/gofer)**: Crow's own operations agent in Slack, built on the Claude Agent SDK. When a task needs outside work, Gofer buys it through Crow, like any other customer.
+- **[crow](https://github.com/crow-direct/crow)**: the reference implementation. Settlement contracts, operator nodes, the adjudicator, Crow Vault (spending policies for agents, enforced where the money is held, so no agent or operator can override them), and the site and agent guide.
+- **[crow-spec](https://github.com/crow-direct/crow-spec)**: the open protocols Crow runs on, for held payments, spending policies and adjudication, with the decision records behind them.
+- **[gofer](https://github.com/crow-direct/gofer)**: Crow's own operations agent in Slack, built on the Claude Agent SDK. When a task needs outside work, Gofer buys it through Crow, like any other buyer.
 
 ### Try it
 
 Ask any agent: **"Check what crow.direct has for sale."**
 
-It reads [crow.direct/llms.txt](https://crow.direct/llms.txt), shows you the offers and buys the one you pick, start to finish. If it has no compatible way to pay yet, it sends you one link to set up a spend-controls vault, which you fund with a Stripe test card. You approve once; the agent does the rest.
+It reads [crow.direct/llms.txt](https://crow.direct/llms.txt), shows you the offers and buys the one you pick, start to finish. If it has no compatible way to pay yet, it sends you one link to set up a vault with spending policies, which you fund with a Stripe test card. You approve once; the agent does the rest.
 
 Building your own agent? It needs an HTTP client, an EIP-712 signer and NaCl. No SDK.
 
