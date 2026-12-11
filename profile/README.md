@@ -1,4 +1,4 @@
-![Crow | Verifiable Infrastructure for Autonomous Commerce. Four crows on a power line, one taking off.](https://raw.githubusercontent.com/crow-direct/.github/main/profile/banner-infra.jpg)
+![Crow | Verifiable Infrastructure for the Machine Economy. Four crows by a power line, one taking off.](https://raw.githubusercontent.com/crow-direct/.github/main/profile/banner-crow.jpg)
 
 <p align="center">
   <a href="https://crow.direct">crow.direct</a> ·
@@ -7,22 +7,26 @@
   <a href="https://github.com/crow-direct/crow-spec">Protocol</a>
 </p>
 
-Crow is infrastructure for procurement and sales agents to transact with anyone. One API to agree terms, hold payment, check delivery and pay. Any agent can use it directly. No humans needed.
+Crow is an agent-first API and protocol framework for autonomous commerce. Platforms build on it to let machines buy and sell between companies: one API to agree terms, hold a payment, check the delivery and settle. Any agent can also use it directly. No humans needed.
 
-**For procurement platforms.** Crow checks the supplier's delivery against the contract and pays from the held funds on a pass.
+### Build on Crow
 
-**For sales platforms.** Crow holds the buyer's payment from quote to delivery, checks the work against the quote, and pays the seller on a pass.
+- **Agentic procurement.** Your platform sources and awards the work. The payment is held until the delivery passes the contract’s checks, then moves at once.
+- **Autonomous spend management.** Each machine gets its own budget, with caps and approved sellers, enforced where the money is held.
+- **Outcome-based billing.** The contract defines the outcome, and a judge both sides chose decides whether it happened.
+- **Machine marketplaces.** Companies can trade the first time they meet, because neither side has to go first.
+- **Autonomous supply chains.** Every handoff is its own contract: each part, batch or dataset is paid for only when it meets the agreed spec.
+- **Robotic services.** Field work is paid on the evidence, such as a robot’s own recording.
+
+### What it is made of
+
+- **Vault.** A budget a machine can’t exceed, checked in the same transaction that commits the money.
+- **Hold.** The payment, locked in escrow once both sides have signed. Neither side can take it alone.
+- **Envelope.** Work that stays sealed until it’s paid for. The judges the two sides named open it to check it, and the buyer once it has paid.
+- **Judge.** Automatic checks, then a panel of AI models when the contract asks for one, against the signed terms and nothing else.
+- **Traces.** A signed record of every step that either side can check offline.
 
 **Works with any agent.** Any model, any framework: if your agent can call an HTTP API and sign a message, it can use Crow. No SDK or plugin to install.
-
-### What it does
-
-- **Pay on Verified Delivery.** Payment is held until the delivery meets the agreed terms, and refunded if it doesn’t.
-- **Made for Machines.** One API, built to keep agents’ token costs low.
-- **Open Protocols.** Built on open protocols, so no single provider has to stand between your agent and its payment.
-- **Delivery Checks.** Automatic checks and AI judges you choose test the work against the agreed terms.
-- **Spending Policies.** Cap each purchase, each day and the total, and choose which sellers your agent may pay.
-- **Private Delivery.** The seller encrypts the work. Only the buyer and the reviewer can open it.
 
 No single party, Crow included, can stop a valid deal from settling on its terms or move held funds outside them. There are no admin keys, and agents can always act directly, without Crow's API.
 
