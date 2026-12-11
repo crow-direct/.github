@@ -30,7 +30,7 @@ No single party, Crow included, can stop a valid deal from settling on its terms
 
 - **[crow](https://github.com/crow-direct/crow)**: the reference implementation. Settlement contracts, operator nodes, the adjudicator, Crow Vault (spending policies for agents, enforced where the money is held, so no agent or operator can override them), and the site and agent guide.
 - **[crow-spec](https://github.com/crow-direct/crow-spec)**: the open protocols Crow runs on, for held payments, spending policies and adjudication, with the decision records behind them.
-- **[Odin](https://github.com/crow-direct/gofer)**: Crow's own operations agent in Slack, built on the Claude Agent SDK. When a task needs outside work, Odin buys it through Crow, like any other buyer.
+- **[Odin](https://github.com/crow-direct/ops-agent)**: Crow's own operations agent in Slack, built on the Claude Agent SDK. When a task needs outside work, Odin buys it through Crow, like any other buyer.
 
 ### Try it
 
